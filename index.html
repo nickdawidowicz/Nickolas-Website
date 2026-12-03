@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-pl="Nickolas – programowanie, gry, boty">Nickolas – code, games, bots</title>
+<meta name="description" content="Nickolas's portfolio: Telegram bots, games, and contact via GitHub, Discord and Telegram.">
+<meta name="theme-color" content="#f3f4ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23171812'/%3E%3Cpath d='M5 12V4l6 8V4' fill='none' stroke='%23f3f4ee' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>
+  document.documentElement.classList.add("js");
+  try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<!-- Tekst w elementach jest po angielsku, polska wersja siedzi obok w data-pl. -->
+<a class="skip" href="#projekty" data-pl="Przejdź do projektów">Skip to projects</a>
+<canvas id="field" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#start">Nickolas</a>
+  <nav aria-label="Main">
+    <a href="#o-mnie" data-pl="O mnie">About</a>
+    <a href="#projekty" data-pl="Projekty">Projects</a>
+    <a href="#kontakt" data-pl="Kontakt">Contact</a>
+  </nav>
+  <div class="settings">
+    <button type="button" id="motion" aria-pressed="true" data-pl="Ruch">Motion</button>
+    <button type="button" id="theme" aria-pressed="false" data-pl="Ciemny">Dark</button>
+    <button type="button" id="lang" aria-pressed="false" lang="pl" title="Polski" aria-label="PL, polski">PL</button>
+  </div>
+</header>
+
+<main>
+  <section id="start" class="hero" data-scene="name">
+    <h1>Nickolas</h1>
+    <p data-pl="Programista, twórca gier, pentester.">Programmer, game developer, pentester.</p>
+    <ul class="quick">
+      <li><a href="https://github.com/nickdawidowicz" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a data-link="discord" href="#kontakt">Discord</a></li>
+      <li><a data-link="telegram" href="#kontakt">Telegram</a></li>
+    </ul>
+  </section>
+
+  <section id="o-mnie" data-scene="helix">
+    <div class="panel about">
+      <h2 data-pl="Jeśli mam zrobić coś dwa razy, piszę do tego skrypt.">If I have to do something twice, I write a script for it.</h2>
+      <p data-pl="Teraz pracuję nad trójwymiarową grą akcji w Unity. Poza tym piszę boty, sprawdzam, co da się zbudować z AI, i uczę się pentestingu.">Right now I’m working on a 3D action game in Unity. I also write bots, explore what can be built with AI, and study pentesting.</p>
+      <dl>
+        <dt data-pl="Języki">Languages</dt><dd>Python, C#, C, C++, JavaScript</dd>
+        <dt data-pl="Narzędzia">Tools</dt><dd>Unity, Git, VS Code, Kali Linux</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="projekty" data-scene="cube">
+    <div class="panel">
+      <h2 data-pl="Projekty">Projects</h2>
+      <ul class="projects">
+        <li><a data-shape="monitor" href="https://github.com/nickdawidowicz/TELEGRAM-COMPUTER-USE-BOT" target="_blank" rel="noopener"><b data-pl="Bot do komputera i ESP32">Computer and ESP32 bot</b><i>Python</i><span data-pl="Stan komputera, zdalne wyłączanie, LED i czujnik temperatury z poziomu Telegrama.">Computer status, remote shutdown, an LED and a temperature sensor, all from Telegram.</span></a></li>
+        <li><a data-shape="note" href="https://github.com/nickdawidowicz/TELEGRAM-NOTE-BOT" target="_blank" rel="noopener"><b data-pl="Bot do notatek">Notes bot</b><i>Python</i><span data-pl="Zapisuje notatki i zamienia wiadomości głosowe na tekst.">Saves notes and turns voice messages into text.</span></a></li>
+        <li><a data-shape="bell" href="https://github.com/nickdawidowicz/TELEGRAM-NOTIFICATIONS-BOT" target="_blank" rel="noopener"><b data-pl="Bot powiadomień">Notifications bot</b><i>Python</i><span data-pl="Wysyła pogodę, kursy walut NBP i nowe wpisy z RSS.">Sends the weather, exchange rates and new RSS posts.</span></a></li>
+        <li><a data-shape="chart" href="https://github.com/nickdawidowicz/TELEGRAM-PRICE-TRACKER-BOT" target="_blank" rel="noopener"><b data-pl="Bot do śledzenia cen">Price tracker bot</b><i>Python</i><span data-pl="Sprawdza ceny co 3 godziny i pisze, gdy spadną poniżej progu.">Checks prices every 3 hours and messages you when they drop below your limit.</span></a></li>
+        <li><a data-shape="card" href="https://github.com/nickdawidowicz/mystery-trader-game" target="_blank" rel="noopener"><b>Mystery Trader</b><i>Python</i><span data-pl="Karciana gra w konsoli: smok, elf albo ork kontra losowy przeciwnik.">A console card game: dragon, elf or orc against a random opponent.</span></a></li>
+        <li><a data-shape="cube" href="https://github.com/nickdawidowicz/Dice-Roller" target="_blank" rel="noopener"><b>Dice Roller</b><i>C++</i><span data-pl="Rzuty kośćmi z historią i statystykami.">Dice rolls with history and statistics.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="kontakt" data-scene="github">
+    <div class="panel">
+      <h2 data-pl="Napisz albo dodaj mnie do znajomych">Message me or add me as a friend</h2>
+      <ul class="contact">
+        <li data-shape="github"><a href="https://github.com/nickdawidowicz" target="_blank" rel="noopener">GitHub</a><small>nickdawidowicz</small></li>
+        <li data-shape="discord"><a data-link="discord">Discord</a><small data-label="discord" data-pl="wkrótce">soon</small><button type="button" id="copy" hidden data-pl="Kopiuj nick">Copy username</button></li>
+        <li data-shape="telegram"><a data-link="telegram">Telegram</a><small data-label="telegram" data-pl="wkrótce">soon</small></li>
+      </ul>
+      <p class="status" role="status" id="status"></p>
+    </div>
+  </section>
+</main>
+<div class="frame" aria-hidden="true"></div>
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
