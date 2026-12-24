@@ -359,7 +359,7 @@
 
   const pref = load("motion");
   moving = false;
-  const wantMotion = pref ? pref === "on" : !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const wantMotion = pref !== "off"; // ruch domyślnie włączony
 
   // Czekamy na font, bo napis i znaki są z niego rysowane.
   Promise.race([
